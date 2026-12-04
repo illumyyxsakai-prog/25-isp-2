@@ -41,6 +41,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab8_1", "lab7_2\lab8_1.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab9_1", "lab9_1\lab9_1.csproj", "{609019DE-132A-47AC-9DDB-9C2B0B6C9C20}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab10", "lab10\lab10.csproj", "{CBBD1A01-2A4D-418F-AD35-68CEBC58789E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -123,6 +125,10 @@ Global
 		{609019DE-132A-47AC-9DDB-9C2B0B6C9C20}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{609019DE-132A-47AC-9DDB-9C2B0B6C9C20}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{609019DE-132A-47AC-9DDB-9C2B0B6C9C20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBBD1A01-2A4D-418F-AD35-68CEBC58789E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBBD1A01-2A4D-418F-AD35-68CEBC58789E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBBD1A01-2A4D-418F-AD35-68CEBC58789E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBBD1A01-2A4D-418F-AD35-68CEBC58789E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
